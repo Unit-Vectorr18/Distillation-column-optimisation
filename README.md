@@ -1,6 +1,6 @@
 # AI-Based Process Optimisation of a Distillation Column
 
-A 4-week project: predict distillate purity with ML (Random Forest,
+Objective: Predict distillate purity with ML (Random Forest,
 XGBoost, ANN), optimise operating conditions and explain the model
 with SHAP.
 
