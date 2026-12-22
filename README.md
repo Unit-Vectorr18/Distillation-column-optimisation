@@ -13,4 +13,4 @@ with SHAP.
    `Firstname_Lastname_Assignment1.ipynb`, then **Commit changes**.
 4. Go to **Contribute → Open pull request → Create pull request**.
 
-**Deadline:** <date, time>
+**Deadline for Assignment 1:** 26th December 2027
